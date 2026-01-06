@@ -1,0 +1,15 @@
+# Read Verilog source files
+read_verilog ../rtl/wb_slave.v
+read_verilog ../rtl/exposure_timer.v
+read_verilog ../rtl/ccd_fsm.v
+read_verilog ../rtl/lvds_timing.v
+read_verilog ../rtl/top.v
+
+# Set Top Module
+hierarchy -top top
+
+# Synthesize
+proc; opt; memory; opt; fsm; opt
+
+# Map to iCE40 FPGA
+synth_ice40 -top top -json fors2_sequencer.json

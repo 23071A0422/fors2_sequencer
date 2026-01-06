@@ -1,0 +1,14 @@
+# Simulation Artifacts
+sim/waves.vcd
+*.vvp
+*.out
+*.log
+
+# Synthesis Artifacts
+*.json
+*.asc
+*.bin
+
+# OS Junk
+.DS_Store
+Thumbs.db
